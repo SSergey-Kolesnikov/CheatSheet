@@ -11,15 +11,10 @@
   - [FastStone Image Viewer](#faststone-image-viewer)
   - [Light Alloy](#light-alloy)
   - [Яндекс.Музыка](#yandex-music)
-- [Облачные хранилища](#cloud-storage)
-  - [Диск-О](#disk-o)
-  - [Яндекс.Диск](#yandex-disk)
 - [Офис](#office)
   - [LibreOffice](#libreoffice)
 - [Связь](#communications)
-  - [Skype](#skype)
   - [Telegram](#telegram)
-  - [Zoom](#zoom)
 - [Утилиты](#utilities)
   - [7-Zip](#7-zip)
   - [Avast Antivirus](#avast-antivirus)
@@ -30,18 +25,15 @@
 - [Web](#web)
   - [Composer](#composer)
   - [DataGrip](#datagrip)
-  - [DBeaver](#dbeaver)
   - [Docker Desktop](#docker-desktop)
   - [FileZilla](#filezilla)
   - [Git](#git)
   - [Insomnia](#insomnia)
   - [Navicat Premium](#navicat-premium)
-  - [Open Server Panel](#open-server-panel)
   - [PhpStorm](#phpstorm)
   - [Postman](#postman)
   - [PuTTY](#putty)
   - [Sublime Text](#sublime-text)
-  - [TablePlus](#tableplus)
 
 <a name="browsers"></a>
 ## Браузеры
@@ -85,27 +77,6 @@
 Сайт: [music.yandex.ru](https://music.yandex.ru/)  
 Скачать: [music.yandex.ru/apps](https://music.yandex.ru/apps), [microsoft.com](https://www.microsoft.com/ru-ru/p/%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0/9nblggh0cb6d)
 
-<a name="cloud-storage"></a>
-## Облачные хранилища
-
-<a name="disk-o"></a>
-### Диск-О
-
-> Программа, которая умеет объединять разные облака в одном пространстве и быстро переносить все файлы с любого диска в Облако Mail.ru.
-
-Сайт: [disk-o.cloud](https://disk-o.cloud/)  
-Скачать: [disk-o.cloud](https://disk-o.cloud/)  
-Аналоги: [Яндекс.Диск](#yandex-disk)
-
-<a name="yandex-disk"></a>
-### Яндекс.Диск
-
-> Облачный сервис, принадлежащий компании Яндекс, позволяющий пользователям хранить свои данные на серверах в «облаке» и передавать их другим пользователям в Интернете. Основное назначение сервиса — синхронизация файлов между различными устройствами.
-
-Сайт: [disk.yandex.ru](https://disk.yandex.ru/)  
-Скачать: [disk.yandex.ru/promo/download](https://disk.yandex.ru/promo/download)  
-Аналоги: [Диск-О](#disk-o)
-
 <a name="office"></a>
 ## Офис
 
@@ -120,25 +91,11 @@
 <a name="communications"></a>
 ## Связь
 
-<a name="skype"></a>
-### Skype
-
-Сайт: [skype.com/ru/](https://www.skype.com/ru/)  
-Скачать: [skype.com/ru/get-skype/](https://www.skype.com/ru/get-skype/)
-
 <a name="telegram"></a>
 ### Telegram
 
 Сайт: [telegram.org](https://telegram.org/)  
 Скачать: [desktop.telegram.org](https://desktop.telegram.org/)
-
-<a name="zoom"></a>
-### Zoom
-
-> Проприетарная программа для организации видеоконференций. Она предоставляет сервис видеотелефонии, который позволяет подключать одновременно до 100 устройств бесплатно, с 40-минутным ограничением для бесплатных аккаунтов. Пользователи имеют возможность повысить уровень обслуживания, используя один из тарифных планов, с максимальным числом подключений до 500 человек одновременно, без ограничений по времени.
-
-Сайт: [zoom.us](https://zoom.us/)  
-Скачать: [zoom.us/download](https://zoom.us/download#client_4meeting)
 
 <a name="utilities"></a>
 ## Утилиты
@@ -209,17 +166,7 @@
 Сайт: [jetbrains.com/datagrip/](https://www.jetbrains.com/datagrip/)   
 Скачать: [jetbrains.com/datagrip/download/](https://www.jetbrains.com/datagrip/download/#section=windows)  
 Лицензия: проприетарная (платная с 30 дневной пробной версией)  
-Аналоги: [DBeaver](#dbeaver), [Navicat Premium](#navicat-premium), [TablePlus](#tableplus)
-
-<a name="dbeaver"></a>
-### DBeaver
-
->  Бесплатный многоплатформенный инструмент для работы с базами данных для разработчиков, администраторов баз данных, аналитиков и всех, кому необходимо работать с базами данных. Поддерживает все популярные базы данных: MySQL, PostgreSQL, SQLite, Oracle, DB2, SQL Server, Sybase, MS Access, Teradata, Firebird, Apache Hive, Phoenix, Presto и др.
-
-Сайт: [dbeaver.io](https://dbeaver.io/)   
-Скачать: [dbeaver.io/download/](https://dbeaver.io/download/)  
-Лицензия: Apache License  
-Аналоги: [DataGrip](#datagrip), [Navicat Premium](#navicat-premium), [TablePlus](#tableplus)
+Аналоги: [Navicat Premium](#navicat-premium)
 
 <a name="docker-desktop"></a>
 ### Docker Desktop
@@ -264,15 +211,7 @@
 Сайт: [navicat.com/ru/products/navicat-premium](https://www.navicat.com/ru/products/navicat-premium)   
 Скачать: [navicat.com/ru/download/navicat-premium](https://www.navicat.com/ru/download/navicat-premium)  
 Лицензия: проприетарная (платная с 14 дневной пробной версией)  
-Аналоги: [DataGrip](#datagrip), [DBeaver](#dbeaver), [TablePlus](#tableplus)
-
-<a name="open-server-panel"></a>
-### Open Server Panel
-
-> Локальный веб-сервер для Windows и программная среда, созданная специально для веб-разработчиков с учётом их рекомендаций и пожеланий.
-
-Сайт: [ospanel.io](https://ospanel.io/)   
-Скачать: [ospanel.io/download/](https://ospanel.io/download/)
+Аналоги: [DataGrip](#datagrip)
 
 <a name="phpstorm"></a>
 ### PhpStorm
@@ -312,13 +251,3 @@
 Сайт: [sublimetext.com](https://www.sublimetext.com/)  
 Скачать: [sublimetext.com/download](https://www.sublimetext.com/download)  
 Лицензия: проприетарная (разработчик позволяет бесплатно и без ограничений ознакомиться с продуктом, однако программа уведомляет о необходимости приобретения лицензии)
-
-<a name="tableplus"></a>
-### TablePlus
-
-> Современный инструмент с элегантным пользовательским интерфейсом, который позволяет одновременно управлять несколькими базами данных, такими как MySQL, PostgreSQL, SQLite, Microsoft SQL Server и другими.
-
-Сайт: [tableplus.com](https://tableplus.com/)  
-Скачать: [tableplus.com/download](https://tableplus.com/download)  
-Лицензия: проприетарная (бесплатная пробная версия ограничена 2 открытыми вкладками, 2 открытыми окнами, 2 расширенными фильтрами одновременно)  
-Аналоги: [DataGrip](#datagrip), [DBeaver](#dbeaver), [Navicat Premium](#navicat-premium)

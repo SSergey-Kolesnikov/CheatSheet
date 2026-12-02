@@ -24,6 +24,7 @@
   - [7-Zip](#7-zip)
   - [Avast Antivirus](#avast-antivirus)
   - [Ditto](#ditto)
+  - [FreeFileSync](#free-file-sync)
   - [Joxi](#joxi)
   - [SafeInCloud](#safeincloud)
 - [Web](#web)
@@ -163,6 +164,14 @@
 
 Сайт: [ditto-cp.sourceforge.io](https://ditto-cp.sourceforge.io/)  
 Скачать: [ditto-cp.sourceforge.io](https://ditto-cp.sourceforge.io/)
+
+<a name="free-file-sync"></a>
+### FreeFileSync
+
+> Бесплатная программа с открытым исходным кодом для сравнения и синхронизации файлов и папок. Позволяет выявлять различия между исходной и целевой папками и передавать только те данные, которые изменились, оптимизируя использование времени и пространства. Подходит для создания резервных копий данных, работы с локальными и сетевыми хранилищами, а также с облачными сервисами.
+
+Сайт: [freefilesync.org](https://freefilesync.org/)  
+Скачать: [freefilesync.org/download.php](https://freefilesync.org/download.php)
 
 <a name="joxi"></a>
 ### Joxi

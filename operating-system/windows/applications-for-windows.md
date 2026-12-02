@@ -30,6 +30,7 @@
   - [Git](#git)
   - [Insomnia](#insomnia)
   - [Navicat Premium](#navicat-premium)
+  - [OpenLens](#openlens)
   - [PhpStorm](#phpstorm)
   - [Postman](#postman)
   - [PuTTY](#putty)
@@ -212,6 +213,14 @@
 Скачать: [navicat.com/ru/download/navicat-premium](https://www.navicat.com/ru/download/navicat-premium)  
 Лицензия: проприетарная (платная с 14 дневной пробной версией)  
 Аналоги: [DataGrip](#datagrip)
+
+<a name="openlens"></a>
+### OpenLens
+
+> Это популярное открытое приложение с графическим интерфейсом для управления кластерами Kubernetes.
+
+Скачать: [github.com/MuhammedKalkan/OpenLens/releases](https://github.com/MuhammedKalkan/OpenLens/releases)  
+Лицензия: MIT
 
 <a name="phpstorm"></a>
 ### PhpStorm

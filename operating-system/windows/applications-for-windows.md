@@ -14,6 +14,7 @@
 - [Офис](#office)
   - [LibreOffice](#libreoffice)
 - [Связь](#communications)
+  - [Max](#max)
   - [Telegram](#telegram)
 - [Утилиты](#utilities)
   - [7-Zip](#7-zip)
@@ -22,6 +23,7 @@
   - [FreeFileSync](#free-file-sync)
   - [Joxi](#joxi)
   - [SafeInCloud](#safeincloud)
+  - [Transmission](#transmission)
 - [Web](#web)
   - [Composer](#composer)
   - [DataGrip](#datagrip)
@@ -92,6 +94,12 @@
 <a name="communications"></a>
 ## Связь
 
+<a name="max"></a>
+### Max
+
+Сайт: [max.ru](https://max.ru/)  
+Скачать: [download.max.ru](https://download.max.ru/#desktop)
+
 <a name="telegram"></a>
 ### Telegram
 
@@ -146,6 +154,14 @@
 
 Сайт: [safe-in-cloud.com](http://www.safe-in-cloud.com/)  
 Скачать: [microsoft.com/store/apps/9NLXL1B6J7LW/](https://www.microsoft.com/store/apps/9NLXL1B6J7LW/)
+
+<a name="transmission"></a>
+### Transmission
+
+> Бесплатный BitTorrent‑клиент с открытым исходным кодом. Его главная особенность — простота и низкое потребление ресурсов: в нём нет «лишних» функций, при этом он стабильно работает и легко управляется.
+
+Сайт: [transmissionbt.com](http://transmissionbt.com/)  
+Скачать: [github.com/transmission/transmission/releases](https://github.com/transmission/transmission/releases)
 
 <a name="web"></a>
 ## Web
@@ -220,7 +236,8 @@
 > Это популярное открытое приложение с графическим интерфейсом для управления кластерами Kubernetes.
 
 Скачать: [github.com/MuhammedKalkan/OpenLens/releases](https://github.com/MuhammedKalkan/OpenLens/releases)  
-Лицензия: MIT
+Лицензия: MIT  
+Плагины: [OpenLens Node/Pod Menu Extension](https://github.com/alebcay/openlens-node-pod-menu/releases)
 
 <a name="phpstorm"></a>
 ### PhpStorm
@@ -231,7 +248,8 @@
 
 Сайт: [jetbrains.com/phpstorm/](https://www.jetbrains.com/phpstorm/)   
 Скачать: [jetbrains.com/phpstorm/download/](https://www.jetbrains.com/phpstorm/download/#section=windows)  
-Лицензия: проприетарная (платная с 30 дневной пробной версией)
+Лицензия: проприетарная (платная с 30 дневной пробной версией)  
+Плагины: [CamelCase (L C)](https://plugins.jetbrains.com/plugin/24007-camelcase/versions), [CamelCase (NetNexus IT Services)](https://plugins.jetbrains.com/plugin/7160-camelcase/versions), [StringManipulation](https://plugins.jetbrains.com/plugin/2162-stringmanipulation/versions)
 
 <a name="postman"></a>
 ### Postman
